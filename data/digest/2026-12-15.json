@@ -1,0 +1,22 @@
+[
+  {
+    "entity_id": "apptronik",
+    "entity_name": "Apptronik (Apollo)",
+    "title": "GXO to deploy up to 1,000 Apollo humanoids from Apptronik in the next four years - The Robot Report",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlh2VDZDWkxLalNhakdOYlNBbTU1bEtaYmRDaXItLWlCT0hTbVhUaFpGdlJQMWVselBkYXpiM3d2UEc0S21SRGd5VjVSZnRubkEwZ3VZelR5bTQ3cmMzZU90YThvXzFKc2p3dUdrSzVVUzhRbThLREhTb19Wc2x0em5XTWp3RHpGZENnY0I5QjdOSWJYc2tqdmhnLU5CRXlVQUtNNERyQXhjaXlpeXEwUg?oc=5",
+    "domain": "news.google.com",
+    "published": "2026-12-14T15:29:52-06:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlh2VDZDWkxLalNhakdOYlNBbTU1bEtaYmRDaXItLWlCT0hTbVhUaFpGdlJQMWVselBkYXpiM3d2UEc0S21SRGd5VjVSZnRubkEwZ3VZelR5bTQ3cmMzZU90YThvXzFKc2p3dUdrSzVVUzhRbThLREhTb19Wc2x0em5XTWp3RHpGZENnY0I5QjdOSWJYc2tqdmhnLU5CRXlVQUtNNERyQXhjaXlpeXEwUg?oc=5\" target=\"_blank\">GXO to deploy up to 1,000 Apollo humanoids from Apptronik in the next four years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Robot Report</font>",
+    "source_feed": "google_news"
+  },
+  {
+    "entity_id": "boston_dynamics_atlas",
+    "entity_name": "Boston Dynamics (Atlas)",
+    "title": "Spot at Kia Georgia | Boston Dynamics",
+    "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
+    "domain": "www.youtube.com",
+    "published": "2026-12-14T09:00:00-06:00",
+    "summary": "What keeps the Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop helping the maintenance team on the ground stay ahead of the problems. Explore what Kia Georgia is doing with Spot today, and where it plans to take the technology next.",
+    "source_feed": "youtube"
+  }
+]
