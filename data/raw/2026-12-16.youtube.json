@@ -3,18 +3,18 @@
     "entity_id": "boston_dynamics_atlas",
     "entity_name": "Boston Dynamics (Atlas)",
     "source_feed": "youtube",
-    "title": "Spot 🤝 Veho for Last Mile Delivery #bostondynamics",
-    "url": "https://www.youtube.com/shorts/TLqau9UtSAY",
-    "published": "2026-12-15T08:17:28-06:00",
-    "summary": "Every day, millions of packages make the trip from a delivery vehicle to someone's front door. Boston Dynamics is partnering with Veho to explore what’s possible."
+    "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics",
+    "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+    "published": "2026-12-16T09:00:01-06:00",
+    "summary": "Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows. For this pilot, Atlas was ingesting work from Manufacturing Execution Systems, finding and placing specific parts in the correct locations, scanning bar codes, displaying performance and work metrics through Orbit for operators, and managing exceptions like dropped parts autonomously. \n\nAya Durbin, Director of Product - Atlas and Daniel Martin, Tech Lead - Data Flywheel discuss what’s new in this deployment, how we’re building general purpose robots and AI, and what humanoids need to deliver value for real customers. \nLearn more about agents for long horizon workflows: https://bit.ly/4ALsDq2"
   },
   {
     "entity_id": "boston_dynamics_atlas",
     "entity_name": "Boston Dynamics (Atlas)",
     "source_feed": "youtube",
-    "title": "Spot at Kia Georgia | Boston Dynamics",
-    "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
-    "published": "2026-12-14T09:00:00-06:00",
-    "summary": "What keeps the Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop helping the maintenance team on the ground stay ahead of the problems. Explore what Kia Georgia is doing with Spot today, and where it plans to take the technology next."
+    "title": "Spot 🤝 Veho for Last Mile Delivery #bostondynamics",
+    "url": "https://www.youtube.com/shorts/TLqau9UtSAY",
+    "published": "2026-12-15T08:17:28-06:00",
+    "summary": "Every day, millions of packages make the trip from a delivery vehicle to someone's front door. Boston Dynamics is partnering with Veho to explore what’s possible."
   }
 ]

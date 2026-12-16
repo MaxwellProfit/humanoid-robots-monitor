@@ -5,7 +5,7 @@
     "source_feed": "official_site",
     "title": "Figure",
     "url": "https://www.figure.ai",
-    "published": "2026-12-16T00:21:09.191598-06:00",
+    "published": "2026-12-16T15:32:29.028634-06:00",
     "summary": "Figure 03 is a general purpose humanoid robot for every day."
   },
   {
@@ -14,7 +14,7 @@
     "source_feed": "official_site",
     "title": "Figure 03 | Figure",
     "url": "https://www.figure.ai/figure",
-    "published": "2026-12-16T00:21:09.354156-06:00",
+    "published": "2026-12-16T15:32:29.119360-06:00",
     "summary": "Figure takes care of household tasks like laundry, cleaning, and doing dishes, all autonomously."
   },
   {
@@ -23,7 +23,7 @@
     "source_feed": "official_site",
     "title": "News | Figure",
     "url": "https://www.figure.ai/news",
-    "published": "2026-12-16T00:21:09.503535-06:00",
+    "published": "2026-12-16T15:32:29.299897-06:00",
     "summary": "Figure and Nscale Sign Strategic Partnership For Up to 100,000 GPUs on the NVIDIA Vera Rubin Platform"
   },
   {
@@ -32,7 +32,7 @@
     "source_feed": "official_site",
     "title": "Company | Figure",
     "url": "https://www.figure.ai/company",
-    "published": "2026-12-16T00:21:09.543545-06:00",
+    "published": "2026-12-16T15:32:29.403887-06:00",
     "summary": "Figure is the first-of-its-kind AI robotics company bringing a general purpose humanoid to life."
   },
   {
@@ -41,7 +41,7 @@
     "source_feed": "official_site",
     "title": "Helix | Figure",
     "url": "https://www.figure.ai/helix",
-    "published": "2026-12-16T00:21:09.695519-06:00",
+    "published": "2026-12-16T15:32:29.555676-06:00",
     "summary": "Helix, our AI system, is a generalist humanoid Vision-Language-Action model that learns and improves over time as it acquires new skills."
   },
   {
@@ -50,7 +50,7 @@
     "source_feed": "official_site",
     "title": "Apptronik - Home",
     "url": "https://apptronik.com/",
-    "published": "2026-12-16T00:21:09.977608-06:00",
+    "published": "2026-12-16T15:32:30.026646-06:00",
     "summary": "Apollo is designed to bring AI into the physical world. With advanced mobility, dexterous manipulation, and the ability to learn new skills, Apollo can help take on physically demanding work in environments built for people. As industries f"
   },
   {
@@ -59,8 +59,35 @@
     "source_feed": "official_site",
     "title": "The World’s Leading Robotics Company | Boston Dynamics",
     "url": "https://bostondynamics.com/",
-    "published": "2026-12-16T00:21:15.039893-06:00",
+    "published": "2026-12-16T15:32:33.646020-06:00",
     "summary": "Discover practical robotics solutions designed to tackle today's and tomorrow's toughest automation challenges."
+  },
+  {
+    "entity_id": "boston_dynamics_atlas",
+    "entity_name": "Boston Dynamics (Atlas)",
+    "source_feed": "official_site",
+    "title": "News | Boston Dynamics",
+    "url": "https://bostondynamics.com/news/",
+    "published": "2026-12-16T15:32:33.824503-06:00",
+    "summary": "Discover the latest news about Boston Dynamics and stay up to date with what we’ve been working on."
+  },
+  {
+    "entity_id": "boston_dynamics_atlas",
+    "entity_name": "Boston Dynamics (Atlas)",
+    "source_feed": "official_site",
+    "title": "Events | Boston Dynamics",
+    "url": "https://bostondynamics.com/events/",
+    "published": "2026-12-16T15:32:34.018572-06:00",
+    "summary": "Find upcoming events to connect with our team, see live product demos, and discover how our solutions are changing the way we work."
+  },
+  {
+    "entity_id": "boston_dynamics_atlas",
+    "entity_name": "Boston Dynamics (Atlas)",
+    "source_feed": "official_site",
+    "title": "Blogs | Boston Dynamics",
+    "url": "https://bostondynamics.com/blog/",
+    "published": "2026-12-16T15:32:34.207048-06:00",
+    "summary": "Stay up-to-date on the latest robotics trends and industry insights from the Boston Dynamics blog."
   },
   {
     "entity_id": "unitree_china",
@@ -68,7 +95,7 @@
     "source_feed": "official_site",
     "title": "Humanoid Robots\n – K-Robotics Shop",
     "url": "https://www.k-robotic.com/collections/humanoid-robots",
-    "published": "2026-12-16T00:21:19.785685-06:00",
+    "published": "2026-12-16T15:32:39.918092-06:00",
     "summary": "For Universities & Schools: We support PO purchases and provide W-9 forms."
   },
   {
@@ -77,7 +104,16 @@
     "source_feed": "official_site",
     "title": "Product support\n – K-Robotics Shop",
     "url": "https://www.k-robotic.com/blogs/product-support",
-    "published": "2026-12-16T00:21:20.155247-06:00",
+    "published": "2026-12-16T15:32:40.310419-06:00",
     "summary": "For Universities & Schools: We support PO purchases and provide W-9 forms."
+  },
+  {
+    "entity_id": "1x",
+    "entity_name": "1x",
+    "source_feed": "official_site",
+    "title": "1X | Home Robots",
+    "url": "https://www.1x.tech",
+    "published": "2026-12-16T15:32:41.255071-06:00",
+    "summary": ""
   }
 ]
