@@ -3,137 +3,137 @@
     "https://www.tesla.com/": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:48.878985-06:00"
+      "seen_at": "2026-12-24T13:25:30.906801-06:00"
     },
     "https://www.tesla.com/blog": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:48.946072-06:00"
+      "seen_at": "2026-12-24T13:25:30.969859-06:00"
     },
     "https://www.figure.ai": {
-      "etag": "\"lh0qylnsdtu7o\"",
+      "etag": "\"178c726ubpru7q\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:49.063731-06:00"
+      "seen_at": "2026-12-24T13:25:31.086669-06:00"
     },
     "https://www.figure.ai/figure": {
-      "etag": "\"33dqtns5u5wfc\"",
+      "etag": "\"jxow9oibfawfc\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:49.132023-06:00"
+      "seen_at": "2026-12-24T13:25:31.148400-06:00"
     },
     "https://www.figure.ai/news": {
-      "etag": "\"t9cdtr9fcd17t6\"",
+      "etag": "\"15ai2mt8oi517t6\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:49.168118-06:00"
+      "seen_at": "2026-12-24T13:25:31.190904-06:00"
     },
     "https://www.figure.ai/company": {
-      "etag": "\"xc9ka5r51f1a9j\"",
+      "etag": "\"z60gkab49i1a9j\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:49.222996-06:00"
+      "seen_at": "2026-12-24T13:25:31.241949-06:00"
     },
     "https://www.figure.ai/helix": {
-      "etag": "\"mn5sjurbg42li3\"",
+      "etag": "\"7dl4rxxt4x2lhj\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:49.263154-06:00"
+      "seen_at": "2026-12-24T13:25:31.296332-06:00"
     },
     "https://apptronik.com/": {
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 16:28:20 GMT",
-      "seen_at": "2026-12-23T13:28:49.455569-06:00"
+      "seen_at": "2026-12-24T13:25:31.431404-06:00"
     },
     "https://apptronik.com/videos": {
       "etag": "W/\"f7c9168ebad73ac7dd72817331f7bf0f\"",
       "last_modified": "Mon, 07 Dec 2026 16:28:05 GMT",
-      "seen_at": "2026-12-23T13:28:49.622373-06:00"
+      "seen_at": "2026-12-24T13:25:31.539501-06:00"
     },
     "https://apptronik.com/apollo": {
       "etag": "W/\"f7c9168ebad73ac7dd72817331f7bf0f\"",
       "last_modified": "Mon, 07 Dec 2026 16:28:05 GMT",
-      "seen_at": "2026-12-23T13:28:49.661806-06:00"
+      "seen_at": "2026-12-24T13:25:31.561303-06:00"
     },
     "https://apptronik.com/press-release": {
       "etag": "W/\"f7c9168ebad73ac7dd72817331f7bf0f\"",
       "last_modified": "Mon, 07 Dec 2026 16:28:05 GMT",
-      "seen_at": "2026-12-23T13:28:49.779126-06:00"
+      "seen_at": "2026-12-24T13:25:31.587645-06:00"
     },
     "https://apptronik.com/news2": {
       "etag": "W/\"f7c9168ebad73ac7dd72817331f7bf0f\"",
       "last_modified": "Mon, 07 Dec 2026 16:28:05 GMT",
-      "seen_at": "2026-12-23T13:28:49.908299-06:00"
+      "seen_at": "2026-12-24T13:25:31.617984-06:00"
     },
     "https://bostondynamics.com/": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 02:56:01 GMT",
-      "seen_at": "2026-12-23T13:28:52.101127-06:00"
+      "last_modified": null,
+      "seen_at": "2026-12-24T13:25:31.868311-06:00"
     },
     "https://bostondynamics.com/news/": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 02:46:13 GMT",
-      "seen_at": "2026-12-23T13:28:52.195476-06:00"
+      "last_modified": null,
+      "seen_at": "2026-12-24T13:25:31.899049-06:00"
     },
     "https://bostondynamics.com/events/": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 02:46:06 GMT",
-      "seen_at": "2026-12-23T13:28:52.293608-06:00"
+      "last_modified": null,
+      "seen_at": "2026-12-24T13:25:31.922869-06:00"
     },
     "https://bostondynamics.com/blog/": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 02:45:57 GMT",
-      "seen_at": "2026-12-23T13:28:52.388486-06:00"
+      "last_modified": null,
+      "seen_at": "2026-12-24T13:25:31.958464-06:00"
     },
     "https://www.sanctuary.ai/": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:54.988608-06:00"
+      "seen_at": "2026-12-24T13:25:33.439231-06:00"
     },
     "https://www.sanctuary.ai/technology": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:56.668346-06:00"
+      "seen_at": "2026-12-24T13:25:34.483711-06:00"
     },
     "https://www.sanctuary.ai/about": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:58.006304-06:00"
+      "seen_at": "2026-12-24T13:25:35.526735-06:00"
     },
     "https://www.sanctuary.ai/news": {
       "etag": null,
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:58.884437-06:00"
+      "seen_at": "2026-12-24T13:25:36.306224-06:00"
     },
     "https://www.k-robotic.com/collections/humanoid-robots": {
-      "etag": "W/\"sfr:computation:v2:a3a6d6342dc859d8463c2ccb10e70ade112da0ca0b09de4e2c9441caa6b0a5f0:7981fb459b2f2ae8078bac1e73e64663\"",
+      "etag": "W/\"sfr:computation:v2:42f7168203993e9fea19797a3d27b7450ea9853e6cf71d4b7f734bb858e38b44:a36fbcda5a43c39e08c8ab5603b317f6\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:59.385404-06:00"
+      "seen_at": "2026-12-24T13:25:36.763251-06:00"
     },
     "https://www.k-robotic.com/blogs/product-support": {
-      "etag": "W/\"sfr:computation:v2:0451d4c9dbe91106945bdd3dd93ea74a3a6b0d64b3afad68434a1b9c17cbc594:7981fb459b2f2ae8078bac1e73e64663\"",
+      "etag": "W/\"sfr:computation:v2:9f1849918dd6751c556f3a03808ef053a496d2f991b9e88ceb92039180b986ae:a36fbcda5a43c39e08c8ab5603b317f6\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:28:59.870188-06:00"
+      "seen_at": "2026-12-24T13:25:37.153711-06:00"
     },
     "https://www.1x.tech": {
       "etag": "\"pyaryh5s6fnwh\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:29:00.519272-06:00"
+      "seen_at": "2026-12-24T13:25:37.378426-06:00"
     },
     "https://www.1x.tech/discover/category/research": {
       "etag": "\"39a7e038c58ec0409b3a9fd68ff5d5c4\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:29:00.549488-06:00"
+      "seen_at": "2026-12-24T13:25:37.395865-06:00"
     },
     "https://www.1x.tech/discover/category/company": {
       "etag": "\"be3ccd6b5c7d109685e342c78e17c28a\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:29:00.574317-06:00"
+      "seen_at": "2026-12-24T13:25:37.409722-06:00"
     },
     "https://www.1x.tech/about": {
       "etag": "\"12b59dc13f6bbc25d5cbb9d8201f55b2\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:29:00.587812-06:00"
+      "seen_at": "2026-12-24T13:25:37.418166-06:00"
     },
     "https://www.1x.tech/order": {
       "etag": "\"2j0pckqw2m2nwk\"",
       "last_modified": null,
-      "seen_at": "2026-12-23T13:29:00.605953-06:00"
+      "seen_at": "2026-12-24T13:25:37.428065-06:00"
     }
   }
 }
