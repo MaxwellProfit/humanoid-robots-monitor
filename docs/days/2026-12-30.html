@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Robot Digest — 2026-12-30</title>
+  <style>
+:root {
+  --bg: #0b0f14;
+  --card: #111824;
+  --text: #e6edf3;
+  --muted: #9fb0c0;
+  --link: #7dd3fc;
+  --border: #1f2a3a;
+  --chip: #0f2233;
+  --good: #22c55e;
+  --warn: #f59e0b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+}
+.header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.brand {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+.sub {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+.nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.pill {
+  background: var(--chip);
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--text);
+}
+.pill.active { outline: 2px solid rgba(125, 211, 252, 0.35); }
+
+.h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 16px 0 6px;
+}
+.small { font-size: 12px; color: var(--muted); line-height: 1.2rem; }
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+@media (min-width: 780px) {
+  .controls { grid-template-columns: 1.2fr 1fr; }
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin: 10px 0;
+}
+.kpi {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.kpi .pill { cursor: default; }
+.input {
+  width: 100%;
+  background: #0f1622;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.chk {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #0f1622;
+  cursor: pointer;
+  user-select: none;
+  font-size: 12px;
+}
+.chk input { accent-color: #7dd3fc; }
+.section-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 20px 0 10px;
+}
+.item-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.25rem;
+}
+.meta {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #0f1622;
+}
+.badge.t1 { border-color: rgba(34,197,94,.35); }
+.badge.t2 { border-color: rgba(34,197,94,.22); }
+.badge.t3 { border-color: rgba(245,158,11,.25); }
+.footer {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.daylist {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.hidden { display:none; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="brand">Humanoid Robots Monitor</div>
+        <div class="sub">Daily coverage across tracked humanoid-robot entities</div>
+      </div>
+      <div class="nav">
+        <a class="pill" href="/humanoid-robots-monitor/index.html">Latest</a>
+        <a class="pill" href="/humanoid-robots-monitor/history.html">History</a>
+        <a class="pill" href="https://github.com/MaxwellProfit/humanoid-robots-monitor" target="_blank" rel="noopener noreferrer">Repo</a>
+      </div>
+    </div>
+
+    <div class="h1">Robot Digest — 2026-12-30</div>
+
+    
+<div class="card">
+  <div class="kpi">
+    <span class="pill">Items shown: <strong id="shownCount">0</strong></span>
+  </div>
+</div>
+
+<div class="card">
+  <div class="small">Top sources today</div>
+  <div class="filters" style="margin-top:10px;"><span class="pill">news.google.com <strong>(7)</strong></span></div>
+</div>
+<div class="section-title">All items</div>
+
+            <div class="card" data-entity="1x" data-text="1x ships first neo humanoid robots to homes—without remote human control - analytics india magazine news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEtTTjRDdjRDVE96UWU3QTBWLURuVVZVWUkzMmNQMk80VEdQc2NEMzhvY3pkano3eHdRMkpHSkMyeTBtY0dHRGoydUhhbVlydlpjeV9YdFhIeGkyR1k5QnM3ZW5qaVJPZUpzRFY3eUdZZFAzUEVWQjAyWkpyaUZPUm1Dd3ZVeVp5NzRpUW1PbC0xQTU4MnozdzgxbExGemZpdjdwV19ZS3BpaTdhM1Q0?oc=5" target="_blank" rel="noopener noreferrer">1X Ships First NEO Humanoid Robots to Homes—Without Remote Human Control - Analytics India Magazine</a></div>
+              <div class="meta">
+                <span>2026-12-30 01:40</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEtTTjRDdjRDVE96UWU3QTBWLURuVVZVWUkzMmNQMk80VEdQc2NEMzhvY3pkano3eHdRMkpHSkMyeTBtY0dHRGoydUhhbVlydlpjeV9YdFhIeGkyR1k5QnM3ZW5qaVJPZUpzRFY3eUdZZFAzUEVWQjAyWkpyaUZPUm1Dd3ZVeVp5NzRpUW1PbC0xQTU4MnozdzgxbExGemZpdjdwV19ZS3BpaTdhM1Q0?oc=5&quot; target=&quot;_blank&quot;&gt;1X Ships First NEO Humanoid Robots to Homes—Without Remote Human Control&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;Analytics India Magazine&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x neo home humanoid deliveries begin, developers next - technosports media group news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUNrakJCV0lyY19xdEctWmFLaEVESFk4Si1WSzBUaHJjNm95RGNlWmktblpEbFR2NGd3Mi1RdVJNOWZzNmNWVGQwaWdseEpFQ1FwbmhTYWN3S3VGOUYwR1dRNUl1N1lSVVNxeTlHNGZsbXpQTUFOdDl2V21ranV2SFQwWUNudw?oc=5" target="_blank" rel="noopener noreferrer">1X NEO Home Humanoid Deliveries Begin, Developers Next - TechnoSports Media Group</a></div>
+              <div class="meta">
+                <span>2026-12-30 01:03</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUNrakJCV0lyY19xdEctWmFLaEVESFk4Si1WSzBUaHJjNm95RGNlWmktblpEbFR2NGd3Mi1RdVJNOWZzNmNWVGQwaWdseEpFQ1FwbmhTYWN3S3VGOUYwR1dRNUl1N1lSVVNxeTlHNGZsbXpQTUFOdDl2V21ranV2SFQwWUNudw?oc=5&quot; target=&quot;_blank&quot;&gt;1X NEO Home Humanoid Deliveries Begin, Developers Next&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;TechnoSports Media Group&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x begins neo home robot deliveries with friends and family and drops remote operation - business upturn news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTm9SeF9SandZVFRrZ1EweDhLcEJ2MlFsZm1PSkpCb3p2T2dBbjhiYWFyY2JFY3NhOVVieVZJMDItZXFQM3otU3pobV9zR2xaTHUtZjVUX0xiVE9LNzMzMWYtUTBXbkV2QmFLQVZ1dW14Rl9BQ3RJT0x1dmJPWUxFQ0tqano2VUV3Z1pYZVJGOWpHWngxSXd0Tk8xU3ZjbjZkM01WcmRqelZaMTExelNzX1Ryand0WHpZcXlHQUMyOVdGcXc?oc=5" target="_blank" rel="noopener noreferrer">1X begins NEO home robot deliveries with friends and family and drops remote operation - Business Upturn</a></div>
+              <div class="meta">
+                <span>2026-12-30 00:30</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTm9SeF9SandZVFRrZ1EweDhLcEJ2MlFsZm1PSkpCb3p2T2dBbjhiYWFyY2JFY3NhOVVieVZJMDItZXFQM3otU3pobV9zR2xaTHUtZjVUX0xiVE9LNzMzMWYtUTBXbkV2QmFLQVZ1dW14Rl9BQ3RJT0x1dmJPWUxFQ0tqano2VUV3Z1pYZVJGOWpHWngxSXd0Tk8xU3ZjbjZkM01WcmRqelZaMTExelNzX1Ryand0WHpZcXlHQUMyOVdGcXc?oc=5&quot; target=&quot;_blank&quot;&gt;1X begins NEO home robot deliveries with friends and family and drops remote operation&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;Business Upturn&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x begins neo home robot deliveries to friends and family - unite.ai news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3NmY1lDQUlkQlRCaV9fYW9nMWFxUmVjTjJGRlRCcHRGX0JGVVRyRzVGMnVIQjc5dUNnQ1JlbE5xZkNHcmhkNnVsWVZEWjlBV24xekczcG9QR1VyNUVUUlJ5ckd0eTUyM2dUdjd0TkVVeWxfY0ExaWp3OXhkcVFwN215M3RSdw?oc=5" target="_blank" rel="noopener noreferrer">1X Begins NEO Home Robot Deliveries to Friends and Family - Unite.AI</a></div>
+              <div class="meta">
+                <span>2026-12-29 19:51</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3NmY1lDQUlkQlRCaV9fYW9nMWFxUmVjTjJGRlRCcHRGX0JGVVRyRzVGMnVIQjc5dUNnQ1JlbE5xZkNHcmhkNnVsWVZEWjlBV24xekczcG9QR1VyNUVUUlJ5ckd0eTUyM2dUdjd0TkVVeWxfY0ExaWp3OXhkcVFwN215M3RSdw?oc=5&quot; target=&quot;_blank&quot;&gt;1X Begins NEO Home Robot Deliveries to Friends and Family&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;Unite.AI&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x ships first neo humanoid robots, 2 days ahead of deadline - forbes news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5" target="_blank" rel="noopener noreferrer">1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline - Forbes</a></div>
+              <div class="meta">
+                <span>2026-12-29 17:51</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5&quot; target=&quot;_blank&quot;&gt;1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;Forbes&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x starts neo humanoid deliveries to staff friends and family - mlq.ai news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNNkhkZ3RlN2tnUWM5bVlOY0czYUhkMnZFSnAxZUpxdm1aU2d6WHRmWGotdUg4RzlzRXBOZkNxOUhUU3hiVmFIWkdpam54aENGZkFYMS1kb05XVmFfdE4xUkZPQ3ZkUndlOUdsU0dpNzVOOE9WNVZQNklnakR1NEZ0UmhWV3JyWE1SYnc?oc=5" target="_blank" rel="noopener noreferrer">1X starts NEO humanoid deliveries to staff friends and family - MLQ.ai</a></div>
+              <div class="meta">
+                <span>2026-12-29 16:28</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMiigFBVV95cUxNNkhkZ3RlN2tnUWM5bVlOY0czYUhkMnZFSnAxZUpxdm1aU2d6WHRmWGotdUg4RzlzRXBOZkNxOUhUU3hiVmFIWkdpam54aENGZkFYMS1kb05XVmFfdE4xUkZPQ3ZkUndlOUdsU0dpNzVOOE9WNVZQNklnakR1NEZ0UmhWV3JyWE1SYnc?oc=5&quot; target=&quot;_blank&quot;&gt;1X starts NEO humanoid deliveries to staff friends and family&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;MLQ.ai&lt;/font&gt;</div>
+            </div>
+            
+
+            <div class="card" data-entity="1x" data-text="1x begins neo humanoid deliveries to friends and family, plans wider rollout in 2027 - ai insider news.google.com 1x">
+              <div class="item-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNSS1HUDM3ZDFIZWlOOUFXOGMzMVNuSzdWaTFWRV91Zjh6UU45V2UyeTdoT1BEMGtqTGxrMmJsWTd0UTk5SnJjbDFrWHktODhlM3pBTzJTUV9HdlNwSkV3YlZ5VkJuTkJJaHQzOGRhQUZCOVAyby0zMktWd0lINlo3aGw0dVhDQkNKM0tDcVJPUC1xWnlSbEJtS0hEa2JuSkxRalVIUWlwSHhTaUpMUkZWaWM5b040Zk5OcHBiVGxB?oc=5" target="_blank" rel="noopener noreferrer">1X Begins Neo Humanoid Deliveries to Friends and Family, Plans Wider Rollout in 2027 - AI Insider</a></div>
+              <div class="meta">
+                <span>2026-12-29 14:43</span>
+                <span>news.google.com</span>
+                <span><span class="badge t5">tier 5</span></span>
+                <span class="badge">1x</span>
+              </div>
+              <div class="small">&lt;a href=&quot;https://news.google.com/rss/articles/CBMivgFBVV95cUxNSS1HUDM3ZDFIZWlOOUFXOGMzMVNuSzdWaTFWRV91Zjh6UU45V2UyeTdoT1BEMGtqTGxrMmJsWTd0UTk5SnJjbDFrWHktODhlM3pBTzJTUV9HdlNwSkV3YlZ5VkJuTkJJaHQzOGRhQUZCOVAyby0zMktWd0lINlo3aGw0dVhDQkNKM0tDcVJPUC1xWnlSbEJtS0hEa2JuSkxRalVIUWlwSHhTaUpMUkZWaWM5b040Zk5OcHBiVGxB?oc=5&quot; target=&quot;_blank&quot;&gt;1X Begins Neo Humanoid Deliveries to Friends and Family, Plans Wider Rollout in 2027&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;AI Insider&lt;/font&gt;</div>
+            </div>
+            
+
+    <div class="footer">Generated automatically.</div>
+  </div>
+
+<script>
+function applyFilters() {
+  const q = (document.getElementById('q')?.value || '').toLowerCase().trim();
+  const checked = Array.from(document.querySelectorAll('input[name="entity"]:checked')).map(x => x.value);
+  const items = Array.from(document.querySelectorAll('[data-entity]'));
+
+  let shown = 0;
+  for (const el of items) {
+    const ent = el.getAttribute('data-entity');
+    const text = el.getAttribute('data-text');
+    const entOk = (checked.length === 0) || checked.includes(ent);
+    const qOk = (!q) || (text && text.includes(q));
+    const ok = entOk && qOk;
+    el.classList.toggle('hidden', !ok);
+    if (ok) shown += 1;
+  }
+  const counter = document.getElementById('shownCount');
+  if (counter) counter.textContent = String(shown);
+}
+
+document.addEventListener('input', (e) => {
+  if (e.target && (e.target.id === 'q' || e.target.name === 'entity')) {
+    applyFilters();
+  }
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  applyFilters();
+});
+</script>
+
+</body>
+</html>
