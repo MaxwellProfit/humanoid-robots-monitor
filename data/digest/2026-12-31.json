@@ -1,0 +1,32 @@
+[
+  {
+    "entity_id": "elon_musk_optimus",
+    "entity_name": "Elon Musk + Optimus",
+    "title": "Optimus Gen 3 Soccer",
+    "url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
+    "domain": "www.youtube.com",
+    "published": "2026-12-31T13:45:00-06:00",
+    "summary": "1v1 Optimus soccer match",
+    "source_feed": "youtube"
+  },
+  {
+    "entity_id": "elon_musk_optimus",
+    "entity_name": "Elon Musk + Optimus",
+    "title": "Optimus Gen 3 | Tesla",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "domain": "www.youtube.com",
+    "published": "2026-12-31T12:16:06-06:00",
+    "summary": "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us - https://www.tesla.com/careers",
+    "source_feed": "youtube"
+  },
+  {
+    "entity_id": "tesla_optimus",
+    "entity_name": "Tesla Optimus",
+    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps - Teslarati",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZTFoWGVqQm1pdTA2YU1xT2dRc1cteXZmTGxBbkhiYmRMR0t0LVlJTmNRUEdHOHZWMGlaYWQ2V0puTzlJZmZrRXlDNW04MWZVcm9HcjM0REZzeTZ2bUJYR0R1ZHhqT1pu?oc=5",
+    "domain": "news.google.com",
+    "published": "2026-12-31T11:03:05-06:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZTFoWGVqQm1pdTA2YU1xT2dRc1cteXZmTGxBbkhiYmRMR0t0LVlJTmNRUEdHOHZWMGlaYWQ2V0puTzlJZmZrRXlDNW04MWZVcm9HcjM0REZzeTZ2bUJYR0R1ZHhqT1pu?oc=5\" target=\"_blank\">Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Teslarati</font>",
+    "source_feed": "google_news"
+  }
+]
