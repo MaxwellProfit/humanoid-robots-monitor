@@ -1,0 +1,29 @@
+[
+  {
+    "entity_id": "elon_musk_optimus",
+    "entity_name": "Elon Musk + Optimus",
+    "source_feed": "youtube",
+    "title": "Optimus plays soccer",
+    "url": "https://www.youtube.com/shorts/vJE5E90adWM",
+    "published": "2026-12-31T14:58:55-06:00",
+    "summary": ""
+  },
+  {
+    "entity_id": "elon_musk_optimus",
+    "entity_name": "Elon Musk + Optimus",
+    "source_feed": "youtube",
+    "title": "Optimus Soccer Match",
+    "url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
+    "published": "2026-12-31T13:45:00-06:00",
+    "summary": "1v1 Optimus soccer match"
+  },
+  {
+    "entity_id": "elon_musk_optimus",
+    "entity_name": "Elon Musk + Optimus",
+    "source_feed": "youtube",
+    "title": "Optimus Gen 3 | Tesla",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "published": "2026-12-31T12:16:06-06:00",
+    "summary": "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us - https://www.tesla.com/careers"
+  }
+]
